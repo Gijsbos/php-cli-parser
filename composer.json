@@ -1,0 +1,29 @@
+{
+    "name": "gijsbos/php-cli-parser",
+    "description": "PHP String Functions",
+    "keywords": [
+        "php-cli-parser",
+        "php cli parser",
+        "cli parser"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Gijs and contributors",
+            "homepage": "https://github.com/gijsbos/php-cli-parser/graphs/contributors"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^5.7 || ^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CommandLineParser\\": "src/"
+        }
+    },
+    "require": {
+        "gijsbos/stringfuncs": "^1.2"
+    }
+}
