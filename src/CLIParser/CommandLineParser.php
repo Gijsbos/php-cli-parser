@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace CommandLineParser;
+namespace gijsbos\CLIParser\CLIParser;
 
 /**
  * CommandLineParser

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-use CommandLineParser\CommandLineParser;
+namespace gijsbos\CLIParser\CLIParser;
 use PHPUnit\Framework\TestCase;
 
 final class CommandLineParserTest extends TestCase 
