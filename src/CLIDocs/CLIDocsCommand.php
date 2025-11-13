@@ -12,7 +12,7 @@ class CLIDocsCommand
     private string $description;
     private array $args;
     private int $depth;
-    private null|CommandLineDocs $parent;
+    private null|CLIDocs $parent;
 
     /**
      * __construct
@@ -69,7 +69,7 @@ class CLIDocsCommand
     /**
      * setParent
      */
-    public function setParent(CommandLineDocs $parent)
+    public function setParent(CLIDocs $parent)
     {
         $this->parent = $parent;
     }
@@ -119,7 +119,7 @@ class CLIDocsCommand
     /**
      * setupForPrint
      */
-    public function setupForPrint(CommandLineDocs $parent, int $depth)
+    public function setupForPrint(CLIDocs $parent, int $depth)
     {
         $this->setParent($parent);
         $this->setDepth($depth);
@@ -139,7 +139,7 @@ class CLIDocsCommand
             return false;
 
         // Print current command
-        echo(print_key_value_spacing($this->getFullNameWithLeadingSpaces(), $this->getDescription(), $maxCharacterSpace, $this->getParent()->getTabsIsSpaces(), CommandLineDocs::colorCodeKeySanitizer()) . "\n");
+        echo(print_key_value_spacing($this->getFullNameWithLeadingSpaces(), $this->getDescription(), $maxCharacterSpace, $this->getParent()->getTabsIsSpaces(), CLIDocs::colorCodeKeySanitizer()) . "\n");
         
         // Sub commands present
         foreach($this->args as $arg)

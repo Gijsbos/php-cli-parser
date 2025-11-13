@@ -6,9 +6,9 @@ namespace gijsbos\CLIParser\CLIDocs;
 use PHPUnit\Framework\TestCase;
 
 /**
- * CommandLineDocsTest
+ * CLIDocsTest
  */
-final class CommandLineDocsTest extends TestCase
+final class CLIDocsTest extends TestCase
 {
     public static function setupBeforeClass() : void
     {

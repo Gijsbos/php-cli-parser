@@ -21,6 +21,6 @@ class CLIDocsOption extends CLIDocsArg
         if(!$this->getParent()->canPrintDepth($this->getDepth()))
             return false;
 
-        echo(print_key_value_spacing($this->getFullNameWithLeadingSpaces(), $this->getDescription(), $maxCharacterSpace, $this->getParent()->getTabsIsSpaces(), CommandLineDocs::colorCodeKeySanitizer()) . "\n");
+        echo(print_key_value_spacing($this->getFullNameWithLeadingSpaces(), $this->getDescription(), $maxCharacterSpace, $this->getParent()->getTabsIsSpaces(), CLIDocs::colorCodeKeySanitizer()) . "\n");
     }
 }

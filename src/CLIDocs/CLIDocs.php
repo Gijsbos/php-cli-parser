@@ -130,7 +130,7 @@ class CLIDocs
     /**
      * create
      * 
-     * @param CommandLineDocsCommand[] $command
+     * @param CLIDocsCommand[] $command
      */
     public function create(array $commands)
     {
